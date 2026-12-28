@@ -1,4 +1,4 @@
-# Babaannenin Koltuğu (Grandma's Couch)
+# Grandma's Couch
 
 A short 3D digging game that runs in the browser. Grandma's ring slips between the couch cushions, you reach in, and the couch swallows you. Now you are the size of a thumb: dig, find things, sell them, upgrade your tools and go deeper. The further down you go, the further back in time you travel: today, the 1990s, the 1960s, and 1964 at the very bottom.
 

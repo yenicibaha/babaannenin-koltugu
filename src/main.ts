@@ -135,7 +135,7 @@ async function intro() {
   ui.say('', ''); ui.curtain(0); sound.hush(); sound.gulp(); vortex.u.uEra.value = 0;
   await swallow('koltuk', skipping ? 0.5 : 2.3, 1, (k) => film.swallow(k));
   film.end(); sound.fall(skipping ? 0.8 : 6);
-  if (!skipping) { ui.title('Babaannenin Koltuğu'); sound.titleChord(); }
+  if (!skipping) { ui.title('Grandma’s Couch'); sound.titleChord(); }
   await drift(6.2, (k) => { vortex.u.uEra.value = k * 0.4; if (skipping) ui.title(''); });
   ui.title(''); skipping = false; ui.skip(null); ui.cinema(false);
   game.pos.y = 3.6; game.input.pitch = -0.25;
