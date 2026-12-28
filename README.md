@@ -2,7 +2,7 @@
 
 A short 3D digging game that runs in the browser. Grandma's ring slips between the couch cushions, you reach in, and the couch swallows you. Now you are the size of a thumb: dig, find things, sell them, upgrade your tools and go deeper. The further down you go, the further back in time you travel: today, the 1990s, the 1960s, and 1964 at the very bottom.
 
-**Play:** https://baha.is-a.dev/babanneminkoltugu (on a computer, with keyboard and mouse). The in-game text is in Turkish.
+**Play:** https://baha.is-a.dev/grandmascouch (on a computer, with keyboard and mouse). The in-game text is in Turkish.
 
 ![Main menu](docs/screenshot.jpg)
 
